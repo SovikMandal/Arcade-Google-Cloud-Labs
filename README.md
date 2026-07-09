@@ -1,10 +1,5 @@
 # Arcade-Google-Cloud-Labs
 ###
-![Google Cloud]
-![GitHub top language]
-![GitHub last commit]
-![ViewCount]
-![Made by Saksham Sharma]
 <br>
 
 Google Cloud Skills Boost is an online platform designed to help you develop skills in Google Cloud technologies. It offers a variety of learning resources that support both beginners and experienced professionals.
@@ -35,8 +30,3 @@ Participants can also earn exciting swags by completing selected Google Cloud la
 
 - Give this repo a ⭐
 - Share with your learning groups
-
-## 📢 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saksham%20Sharma-blue?logo=linkedin)]([https://www.linkedin.com/in/sovik-mandal-6bba46285])
-[![GitHub](https://img.shields.io/badge/GitHub-Saksham%20Sharma-black?logo=github)](https://github.com/SovikMandal)
